@@ -1,0 +1,21 @@
+ROADZILLA - ALL RIGHTS RESERVED
+Copyright (c) 2026 SoL0moon
+
+You may:
+- download ROADZILLA from the author's own pages (GitHub and Nexus Mods)
+- install it and play Dirt Town with it, alone or in multiplayer
+- show it in videos, streams and screenshots
+
+You may NOT, without written permission from SoL0moon:
+- copy, re-upload, mirror, share or sell the mod or any part of it
+- change it, or publish changed versions
+- use its model, code, scripts, texts or pictures in other mods, mod packs or projects
+
+No other rights are granted.
+
+NO WARRANTY: ROADZILLA is provided "as is", without warranty of any kind. The author is not liable for any damage,
+lost saves or problems with your game or computer. Use it at your own risk.
+
+THIRD-PARTY PARTS: this licence does not cover parts made by others. The plugin interface of the Dirt Town Mod Loader is
+by veilednet and stays under its MIT licence (docs\LICENSE_DirtTownModLoader.txt in the mod's folder).
+Dirt Town and the Dirt Town Mod Loader belong to their owners. This is an unofficial fan mod.
