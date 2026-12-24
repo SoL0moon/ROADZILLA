@@ -77,7 +77,7 @@ I make this **for fun in my free time**. I only fix things **when I have time**,
 - **The makers of Dirt Town** for a game with so much dirt to move.
 - **Everyone** who plays, tests and reports bugs.
 
-Idea, design and testing in the game: **SoL0moon**. Made with AI tools: most of the code, the 3D model, the sounds and the texts.
+Idea, design and testing in the game: **SoL0moon**.
 
 More from me: [GRAVELGENERATOR](https://github.com/SoL0moon/GRAVELGENERATOR)
 
