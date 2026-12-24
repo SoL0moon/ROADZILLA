@@ -1,6 +1,8 @@
 ROADZILLA - ALL RIGHTS RESERVED
 Copyright (c) 2026 SoL0moon
 
+Do NOT upload this mod to the Steam Workshop or anywhere else.
+
 You may:
 - download ROADZILLA from the author's own pages (GitHub and Nexus Mods)
 - install it and play Dirt Town with it, alone or in multiplayer

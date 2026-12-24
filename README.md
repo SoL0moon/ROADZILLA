@@ -19,6 +19,9 @@
 > [!IMPORTANT]
 > ROADZILLA is made for **Keem's [Dirt Town Mod Loader](https://www.nexusmods.com/dirttown/mods/87) 4.1.0 or newer**. Install the loader first, it is not included. It does not run on Open Dirt Mod Loader.
 
+> [!CAUTION]
+> **Do NOT upload this mod to the Steam Workshop or anywhere else.**
+
 ## 🟢 What it does
 
 - 🦷 **Cuts:** the drums in front take the ground away right at the teeth.
@@ -83,7 +86,7 @@ More from me: [GRAVELGENERATOR](https://github.com/SoL0moon/GRAVELGENERATOR)
 
 ## 🔴 Licence
 
-**All rights reserved.** You may download it here or on Nexus Mods and play with it. You may **not** copy, change, re-upload or share it, or use parts of it in other mods. See [LICENSE.txt](LICENSE.txt).
+**All rights reserved. Do NOT upload this mod to the Steam Workshop or anywhere else.** You may download it here or on Nexus Mods and play with it. You may **not** copy, change, re-upload or share it, or use parts of it in other mods. See [LICENSE.txt](LICENSE.txt).
 
 The plugin interface of the Dirt Town Mod Loader stays under veilednet's MIT licence (included in the download).
 
