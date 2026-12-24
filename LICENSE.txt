@@ -19,5 +19,6 @@ NO WARRANTY: ROADZILLA is provided "as is", without warranty of any kind. The au
 lost saves or problems with your game or computer. Use it at your own risk.
 
 THIRD-PARTY PARTS: this licence does not cover parts made by others. The plugin interface of the Dirt Town Mod Loader is
-by veilednet and stays under its MIT licence (docs\LICENSE_DirtTownModLoader.txt in the mod's folder).
+by veilednet and stays under its MIT licence (docs\LICENSE_DirtTownModLoader.txt in the mod's folder). roadzilla.dll
+contains Dear ImGui by Omar Cornut, under its MIT licence (docs\LICENSE_DearImGui.txt).
 Dirt Town and the Dirt Town Mod Loader belong to their owners. This is an unofficial fan mod.

@@ -1,7 +1,7 @@
 <p align="center"><img src="images/roadzilla.jpg" alt="ROADZILLA, a giant green road builder, with a fresh road behind it"></p>
 
 <p align="center">
-  <a href="https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.0/ROADZILLA-1.0.0-installer.zip"><img alt="DOWNLOAD INSTALLER (recommended)" width="720" src="images/download-installer.svg"></a>
+  <a href="https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.1/ROADZILLA-1.0.1-installer.zip"><img alt="DOWNLOAD INSTALLER (recommended)" width="720" src="images/download-installer.svg"></a>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <sub>Installing by hand? <a href="https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.0/ROADZILLA-1.0.0.zip">Download the plain zip without installer</a> and turn on <code>extended luau = true</code> yourself.</sub>
+  <sub>Installing by hand? <a href="https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.1/ROADZILLA-1.0.1.zip">Download the plain zip without installer</a> and turn on <code>extended luau = true</code> yourself.</sub>
 </p>
 
 <h1 align="center">🦖 ROADZILLA 🛣️</h1>
@@ -18,7 +18,7 @@
 <p align="center"><b>Eats the hill in front, lays a finished asphalt road behind, in one pass.</b><br>A drivable road builder for <b>Dirt Town</b>.</p>
 
 <p align="center">
-  <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-43a047?style=for-the-badge">
+  <img alt="Version 1.0.1" src="https://img.shields.io/badge/version-1.0.1-43a047?style=for-the-badge">
   <img alt="Dirt Town 0.2.0" src="https://img.shields.io/badge/Dirt%20Town-0.2.0-ff8a65?style=for-the-badge">
   <a href="https://www.nexusmods.com/dirttown/mods/87"><img alt="Needs Keem's Dirt Town Mod Loader 4.1.0 or newer" src="https://img.shields.io/badge/needs-Keem's%20Mod%20Loader%204.1.0+-4fc3f7?style=for-the-badge"></a>
   <a href="LICENSE.txt"><img alt="All rights reserved" src="https://img.shields.io/badge/licence-all%20rights%20reserved-e53935?style=for-the-badge"></a>
@@ -36,6 +36,7 @@
 - 🛣️ **Paves:** the paver behind lays gravel and asphalt while you drive, through curves too.
 - 🌲 **Shreds:** trees, felled wood and rocks at the drums are gone at once while it builds.
 - 📏 **Follows your grade sticks:** it cuts down exactly to their height. Or it follows the land, or cuts straight through every hill.
+- 📐 **Shows the height first:** a line grid in front of the drums lies where the road will be. Green fits, red has to go, blue is lower than the road.
 
 It only takes ground away and never fills holes. Where the land is lower, the road lies on the land.
 
@@ -43,13 +44,13 @@ It only takes ground away and never fills holes. Where the land is lower, the ro
 
 1. Install the **[Dirt Town Mod Loader](https://www.nexusmods.com/dirttown/mods/87)**, start the game once to the main menu and close it.
 2. Back up your saves (`AppData\Roaming\Dirt Town`).
-3. **[Download the installer](https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.0/ROADZILLA-1.0.0-installer.zip)** and unpack the whole zip.
+3. **[Download the installer](https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.1/ROADZILLA-1.0.1-installer.zip)** and unpack the whole zip.
 4. Double-click **CLICK HERE TO INSTALL.bat**, read the notice, type YES. It checks for the loader, copies the mod and sets `extended luau = true`.
 5. Start the game and buy ROADZILLA at the forward station (VEHICLES).
 
 Windows says "Windows protected your PC"? Click **More info > Run anyway**.
 
-**Without the installer:** unpack [ROADZILLA-1.0.0.zip](https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.0/ROADZILLA-1.0.0.zip) into the game folder and set `extended luau = true` in `mod_configs\mod_loader.ini`.
+**Without the installer:** unpack [ROADZILLA-1.0.1.zip](https://github.com/SoL0moon/ROADZILLA/releases/download/v1.0.1/ROADZILLA-1.0.1.zip) into the game folder and set `extended luau = true` in `mod_configs\mod_loader.ini`.
 
 > [!WARNING]
 > `extended luau` lets all mod scripts use more of the game, also scripts of a multiplayer host. Only use mods and join hosts you trust.
@@ -67,7 +68,11 @@ Windows says "Windows protected your PC"? Click **More info > Run anyway**.
 
 **When you stop building:** drive on for about 20 m, so the last piece gets its asphalt too. Or drive 1 m backwards or stop the engine, then it is laid at once.
 
-The building keys, lane markings and shredding can be changed in `mod_configs\roadzilla.ini`.
+A switch at the bottom of the screen shows the height mode in use in green, and the card under it how far the grade sticks are away.
+
+**N and K do nothing?** Then `extended luau` is off. The card in the machine says so: press N once and restart the game.
+
+The building keys, the line grid, lane markings and shredding can be changed in `mod_configs\roadzilla.ini`.
 
 ## 🟠 Known limits
 
@@ -96,6 +101,6 @@ More from me: [GRAVELGENERATOR](https://github.com/SoL0moon/GRAVELGENERATOR)
 
 **All rights reserved. Do NOT upload this mod to the Steam Workshop or anywhere else.** You may download it here or on Nexus Mods and play with it. You may **not** copy, change, re-upload or share it, or use parts of it in other mods. See [LICENSE.txt](LICENSE.txt).
 
-The plugin interface of the Dirt Town Mod Loader stays under veilednet's MIT licence (included in the download).
+The plugin interface of the Dirt Town Mod Loader stays under veilednet's MIT licence, Dear ImGui under Omar Cornut's MIT licence (both included in the download).
 
 Use at your own risk, no warranty. This is an unofficial fan mod.
